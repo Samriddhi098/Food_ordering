@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up | Foodie</title>
+  <style>
+    :root {
+      --c-yellow: #ffcc00;
+      --c-dark: #1a1a1a;
+      --c-light: #ffffff;
+      --c-gray: #f4f4f4;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: var(--c-gray);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .signup-container {
+      background: var(--c-light);
+      padding: 2rem;
+      border-radius: 1.2rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .signup-container h2 {
+      color: var(--c-dark);
+      margin-bottom: 1rem;
+    }
+
+    .signup-container p {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 2rem;
+    }
+
+    .signup-container input {
+      width: 100%;
+      padding: 0.9rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ddd;
+      border-radius: 0.8rem;
+      outline: none;
+      font-size: 1rem;
+      transition: border 0.3s;
+    }
+
+    .signup-container input:focus {
+      border-color: var(--c-yellow);
+    }
+
+    .signup-container button {
+      width: 100%;
+      padding: 1rem;
+      background: var(--c-yellow);
+      border: none;
+      border-radius: 0.8rem;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .signup-container button:hover {
+      background: #e6b800;
+    }
+
+    .signup-container .alt {
+      margin-top: 1rem;
+      font-size: 0.85rem;
+    }
+
+    .signup-container .alt a {
+      color: var(--c-yellow);
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="signup-container">
+    <h2>Create Account</h2>
+    <p>Join us and order your favorite pizzas now 🍕</p>
+    
+    <form id="signupForm">
+      <input type="text" name="name" placeholder="Full Name" required />
+      <input type="email" name="email" placeholder="Email Address" required />
+      <input type="password" name="password" placeholder="Password" required />
+      <input type="password" name="confirmPassword" placeholder="Confirm Password" required />
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <div class="alt">
+      Already have an account? <a href="/frontend/login.html">Login</a>
+    </div>
+    <p id="msg"></p>
+  </div>
+  <script src="/frontend/signup.js"></script>
+</body>
+</html>
